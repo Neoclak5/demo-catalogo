@@ -36,7 +36,7 @@
       <section class="caja info">${N.info.map(([t, x]) => h`<div><h2>${t}</h2><p>${x}</p></div>`)}</section><footer class="pie"><div class="caja">${N.datos.map((x) => h`<p>${x}</p>`)}<p>Negocio ficticio, hecho para mostrar cómo funciona.</p></div></footer>`);
   };
   let sigue = null;
-  const entrar = (f) => { sigue = f; D.ventana('¿Quién sos?', h`<form class="form" data-f="entrar">${D.campo({ n: 'Nombre y apellido', k: 'n', extra: 'autocomplete="name" maxlength="50"' })}${D.campo({ n: 'Teléfono', k: 'tel', t: 'tel', extra: 'autocomplete="tel" pattern="[0-9 +()\\-]{6,20}" title="Solo números, espacios y guiones"' })}<button class="boton">Seguir</button></form><p class="nota">${packs ? 'La primera clase es de regalo.' : 'Solo hace falta la primera vez.'} Para probar con una cuenta que ya existe, entrá como <button class="enlace" data-a="como" data-id="s2">${s.socios[2].n}</button></p>`); };
+  const entrar = (f) => { sigue = f; D.ventana('¿Quién sos?', h`<form class="form" data-f="entrar">${D.campo({ n: 'Nombre y apellido', k: 'n', extra: 'autocomplete="name" maxlength="50"' })}${D.campo({ n: 'Teléfono', k: 'tel', t: 'tel', extra: 'autocomplete="tel" pattern="[0-9 +\\(\\)\\-]{6,20}" title="Solo números, espacios y guiones"' })}<button class="boton">Seguir</button></form><p class="nota">${packs ? 'La primera clase es de regalo.' : 'Solo hace falta la primera vez.'} Para probar con una cuenta que ya existe, entrá como <button class="enlace" data-a="como" data-id="s2">${s.socios[2].n}</button></p>`); };
   const anotar = (k) => {
     const c = parte(k), u = yo(); if (!u) return entrar(() => anotar(k));
     if (en(k).some((r) => r.s === u.id) || esp(k).some((r) => r.s === u.id)) return D.pintar();

@@ -1,6 +1,6 @@
 :root { --fondo: #e8efe9; --papel: #fff; --tinta: #1c2b24; --suave: #52645a; --linea: #bfcfc4; --acento: #b3261e; --sobre: #fff; --tenue: #fff; --r: 4px; --titulo: 'Familjen Grotesk'; --texto: 'Hanken Grotesk'; }
 /* Chapa perforada de taller, donde se cuelgan las herramientas */
-.portada { background: radial-gradient(circle, #a9beb0 3px, transparent 3.6px) 0 0 / 26px 26px, #c9d8cd; }
-.portada .saludo, .portada .lado { background: #c9d8cd; width: fit-content; padding: .2rem .6rem .5rem 0; }
+.portada { background: #c9d8cd; }
+@media (min-width: 900px) { .portada { background: linear-gradient(90deg, #c9d8cd 52%, transparent 64%), radial-gradient(circle, #a9beb0 3px, transparent 3.6px) 0 0 / 26px 26px, #c9d8cd; } }
 .saludo h1 { font-weight: 700; color: #b3261e; }
 .tareas li { border-top-color: #1c2b24; }

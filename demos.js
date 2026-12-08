@@ -22,4 +22,13 @@
   { s: 'cerrajeria', m: 'propia', g: 'Turnos y cupos', n: 'Cerrajería de urgencia', e: 'Cerrajería Doble Vuelta', t: 'Precio y demora antes de llamar. El panel ordena los trabajos por urgencia.' },
   { s: 'cochera', m: 'propia', g: 'Gestión del local', n: 'Garage y cocheras', e: 'Cochera La Rampa', t: 'Plano en vivo, cobro por hora, abonos mensuales y recordatorios de pago.' },
   { s: 'kiosco', m: 'propia', js: ['dibujos'], g: 'Gestión del local', n: 'Kiosco y almacén', e: 'Kiosco Don Tilo', t: 'Venta rápida, libreta de fiado que suma sola y lista de qué reponer.' },
+  { s: 'stock-ventas', m: 'propia', js: ['graficos'], css: ['graficos'], g: 'Datos y automatización', n: 'Pronóstico de ventas y stock', e: 'Mayorista Quillango', t: 'Anticipa cuánto vas a vender, avisa qué se corta y arma el pedido. Se puede probar con ventas propias.' },
+  { s: 'planillas', m: 'limpieza', css: ['graficos'], g: 'Datos y automatización', n: 'Limpieza de planillas', e: 'Distribuidora Agua Mansa', t: 'Unifica repetidos, fechas, teléfonos y categorías, y deja un script para repetirlo.' },
+  { s: 'spreadsheet-cleanup', m: 'limpieza', css: ['graficos'], lang: 'en', g: 'Datos y automatización', n: 'Spreadsheet cleanup (in English)', e: 'Juniper Trail Outfitters', t: 'The same cleanup tool for clients abroad, with a reusable Python script.' },
+  { s: 'conciliacion', m: 'propia', css: ['graficos'], g: 'Datos y automatización', n: 'Conciliación de comprobantes', e: 'Administración Nogales', t: 'Cruza dos planillas, encuentra lo que falta y explica cada diferencia.' },
+  { s: 'cobranzas', m: 'propia', js: ['graficos'], css: ['graficos'], g: 'Datos y automatización', n: 'Gestión de cobranzas', e: 'Mojón Cobranzas', t: 'A quién contactar hoy, con qué mensaje y sin pasar el límite de contactos.' },
+  { s: 'hotel-consultas', m: 'propia', js: ['graficos'], css: ['graficos'], g: 'Datos y automatización', n: 'Medición de consultas de un hotel', e: 'Hotel Mirador del Sur', t: 'Qué canal trae reservas, cuánto se tarda en contestar y por qué se pierden.' },
+  { s: 'pesca-planta', m: 'propia', js: ['graficos'], css: ['graficos'], g: 'Datos y automatización', n: 'Planta pesquera', e: 'Pesquera Don Anzuelo', t: 'Parte digital, seguimiento de cada lote y alertas de temperatura y rendimiento.' },
+  { s: 'bot-consultas', m: 'propia', css: ['graficos'], g: 'Datos y automatización', n: 'Bot de preguntas frecuentes', e: 'Asistente de consultas', t: 'Contesta con las respuestas del dueño, no inventa y deriva lo que no sabe.' },
+  { s: 'kit-comercio', m: 'propia', js: ['qrcode'], css: ['graficos'], g: 'Gestión del local', n: 'Kit de WhatsApp y Google', e: 'Kit para comercios', t: 'Textos, respuestas rápidas y cartel con QR listos para cualquier comercio.' },
 ];

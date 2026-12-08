@@ -1,0 +1,8 @@
+:root { --fondo: #fbfcf7; --papel: #fff; --tinta: #17301c; --suave: #4d6250; --linea: #d3ddcf; --acento: #1f6b34; --sobre: #fff; --tenue: #eaf3df; --r: 5px; --titulo: 'Archivo'; --texto: 'Figtree'; }
+.portada { background: #ffd43b; }
+.saludo h1 { font-weight: 800; }
+.portada .boton.claro { border-color: var(--tinta); }
+.cat { border-bottom: 4px solid var(--tinta); padding-bottom: .35rem; margin-bottom: 0; font-weight: 750; }
+.d-lista li:first-child { border-top: 0; }
+.estrella { color: #b57b00; }
+.marca .dib { width: 52px; }

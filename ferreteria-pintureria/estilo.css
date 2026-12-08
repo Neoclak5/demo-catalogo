@@ -1,0 +1,7 @@
+:root { --fondo: #fff; --papel: #fff; --tinta: #14183a; --suave: #555a7a; --linea: #d9dcec; --acento: #2746c7; --sobre: #fff; --tenue: #eef1fd; --r: 8px; --titulo: 'Outfit'; --texto: 'Figtree'; }
+/* Una pincelada por color de la carta, como muestra de pinturería */
+.portada { background: linear-gradient(90deg, #2746c7 0 34%, #f2b705 34% 52%, #e4572e 52% 68%, #2a9d8f 68% 84%, #f3d9e0 84%) top / 100% 18px no-repeat; padding-top: 18px; }
+.saludo h1 { font-weight: 700; color: #2746c7; }
+.calc { background: #ffd23f; }
+.calc .boton { background: #14183a; border-color: #14183a; }
+.cat { font-weight: 650; color: #2746c7; }

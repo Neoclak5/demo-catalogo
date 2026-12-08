@@ -1,0 +1,4 @@
+:root { --fondo: #f4f6f8; --papel: #fff; --tinta: #1a2733; --suave: #56636f; --linea: #ccd4db; --acento: #c81e2b; --sobre: #fff; --tenue: #fdeaeb; --r: 4px; --titulo: 'Oswald'; --texto: 'Public Sans'; }
+.portada { background: #dbe4ec; } .portada h1 { font-weight: 600; letter-spacing: 0; } .portada .nombre { font-weight: 500; }
+/* La calco del service que va en el parabrisas */
+.calco { width: min(100%, 320px); margin-inline: auto; background: #fff; border: 10px solid #1f56a8; border-radius: 20px; padding: 1.3rem 1.4rem; text-align: center; rotate: 3deg; } .calco b { display: block; font: 650 clamp(2.6rem, 9vw, 3.6rem)/1.1 'Oswald'; color: #c81e2b; } .calco hr { border: 0; border-top: 2px dashed #1f56a8; margin: 1rem 0; } .calco strong { display: block; margin-top: .8rem; font: 500 1.2rem 'Oswald'; color: #1f56a8; }

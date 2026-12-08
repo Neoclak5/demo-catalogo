@@ -1,0 +1,4 @@
+:root { --fondo: #fff; --papel: #fff; --tinta: #072b31; --suave: #44636a; --linea: #c8dde0; --acento: #e0402a; --sobre: #fff; --tenue: #dff3f3; --r: 10px; --titulo: 'Unbounded'; --texto: 'Figtree'; --luz: #ffd21f; --apagada: #0b4a54; --plano-manta: #12a5a5; --plano-cama: #e2eeee; }
+.portada { background: #2cc4c0; }
+.portada h1 { font-weight: 800; font-size: clamp(1.9rem, 1.2rem + 2.5vw, 3.1rem); line-height: 1.08; } h2, .fichas h3 { letter-spacing: -.02em; } .fichas h3 { font-size: 1.1rem; } .lugares h2 { font-size: 1.4rem; } .mas h2, .mi h2 { font-size: 1.1rem; } .desde b { font-size: 1.2rem; } .cifras b { font-size: 1.4rem; } .panel > .caja > h1 { font-size: 1.5rem; } .v-cab h2 { font-size: 1.05rem; } .mes h4 { font-size: .95rem; }
+.portada .boton { --acento: #072b31; }

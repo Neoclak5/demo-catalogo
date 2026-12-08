@@ -1,0 +1,5 @@
+:root { --fondo: #f3f5f6; --papel: #fff; --tinta: #182a3d; --suave: #55657a; --linea: #cdd6de; --acento: #182a3d; --sobre: #fff; --tenue: #dfe7ec; --r: 2px; --titulo: 'Epilogue'; --texto: 'Hanken Grotesk'; }
+/* Guarda tejida en punto V */
+.portada::after { content: ''; display: block; height: 34px; background: repeating-linear-gradient(60deg, #182a3d 0 6px, transparent 6px 17px) left / 17px 17px, repeating-linear-gradient(-60deg, #c8502f 0 6px, transparent 6px 17px) left / 17px 17px, #dfe7ec; }
+.saludo h1 { font-weight: 700; font-size: clamp(2rem, 1.2rem + 3vw, 3.4rem); }
+.estrella { display: none; }

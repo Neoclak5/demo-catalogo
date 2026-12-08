@@ -1,0 +1,30 @@
+window.NEGOCIO = {
+  nombre: 'Doña Remolacha', bajada: 'Verdulerías de barrio, seis locales', disposicion: 'carteles', semilla: 23, primerPedido: 2310,
+  vidriera: [['banana'], ['manzana', '#e5404a'], ['pera'], ['citrico'], ['sandia'], ['choclo'], ['lechuga'], ['zapallo']],
+  titular: 'Pedí a tu verdulería de siempre', texto: 'Los mismos precios del local. Elegís tu sucursal, armás la bolsa y pasás a buscarla, o te la llevamos.',
+  pedido: {
+    sucursales: [
+      { id: 'cen', n: 'Centro', dir: 'Calle Ejemplo 1450', hor: 'Lunes a sábado de 8 a 20.30' }, { id: 'pue', n: 'Puerto', dir: 'Av. Muestra 320', hor: 'Lunes a sábado de 8 a 20' },
+      { id: 'con', n: 'Constitución', dir: 'Calle Prueba 5610', hor: 'Todos los días de 8 a 21' }, { id: 'jua', n: 'San Juan', dir: 'Av. Ficticia 2875', hor: 'Lunes a sábado de 8 a 20' },
+      { id: 'mog', n: 'Mogotes', dir: 'Calle Inventada 90', hor: 'Todos los días de 9 a 21' }, { id: 'nor', n: 'Norte', dir: 'Av. Imaginaria 7200', hor: 'Lunes a sábado de 8 a 20' }],
+    entregas: [{ id: 'retiro', n: 'Paso a buscarlo' }, { id: 'envio', n: 'Envío a domicilio', costo: 2500, direccion: true }],
+    franjas: ['Hoy de 10 a 13', 'Hoy de 17 a 20', 'Mañana de 10 a 13'], pagos: ['Efectivo', 'Transferencia', 'Débito al recibir'], aviso: 'Lo que va por kilo se pesa al armar la bolsa: el total puede variar un poco.', ejemploNota: 'Bananas no tan maduras',
+  },
+  datos: ['Seis sucursales', 'Envíos a 15 cuadras de cada local', 'Mercadería fresca todos los días'],
+  cats: ['Frutas', 'Verduras', 'Hojas', 'Almacén fresco'],
+  productos: [
+    ['banana', 'Banana', 'Frutas', 'banana', '', [['el kilo', 2700, .5]], { oferta: 3200 }], ['manzana', 'Manzana roja', 'Frutas', 'manzana', '', [['el kilo', 3500, .5]]],
+    ['verde', 'Manzana verde', 'Frutas', 'manzana', '#7da83b', [['el kilo', 3600, .5]], { no: ['pue'] }], ['pera', 'Pera', 'Frutas', 'pera', '', [['el kilo', 2900, .5]]],
+    ['naranja', 'Naranja de jugo', 'Frutas', 'citrico', '', [['el kilo', 1800, 1], ['bolsa de 5 kg', 7900]]], ['limon', 'Limón', 'Frutas', 'citrico', '#e8cf34', [['el kilo', 2600, .5]]],
+    ['frutilla', 'Frutilla', 'Frutas', 'frutilla', '', [['el medio kilo', 3900]], { nota: 'Llega martes y viernes', no: ['nor', 'jua'] }], ['sandia', 'Sandía', 'Frutas', 'sandia', '', [['la mitad', 5200]], { no: ['cen'] }],
+    ['uva', 'Uva', 'Frutas', 'uva', '', [['el kilo', 6200, .5]], { hay: false }],
+    ['papa', 'Papa negra', 'Verduras', 'papa', '#a87b4a', [['el kilo', 1200, 1], ['bolsa de 5 kg', 4900]], { oferta: 1400 }], ['cebolla', 'Cebolla', 'Verduras', 'cebolla', '', [['el kilo', 1300, .5]]],
+    ['tomate', 'Tomate redondo', 'Verduras', 'tomate', '', [['el kilo', 2900, .5]]], ['zanahoria', 'Zanahoria', 'Verduras', 'zanahoria', '', [['el kilo', 1400, .5]]],
+    ['remolacha', 'Remolacha', 'Verduras', 'cebolla', '#7c1446', [['el atado', 2100]], { nota: 'La especialidad de la casa' }], ['calabaza', 'Calabaza', 'Verduras', 'zapallo', '', [['el kilo', 1500, .5]]],
+    ['morron', 'Morrón rojo', 'Verduras', 'morron', '', [['el kilo', 5600, .25]]], ['berenjena', 'Berenjena', 'Verduras', 'berenjena', '', [['el kilo', 2700, .5]]], ['choclo', 'Choclo', 'Verduras', 'choclo', '', [['paquete de tres', 3000]]],
+    ['palta', 'Palta', 'Verduras', 'palta', '', [['la unidad', 2100]], { no: ['pue', 'nor'] }],
+    ['lechuga', 'Lechuga', 'Hojas', 'lechuga', '', [['la planta', 1600]]], ['acelga', 'Acelga', 'Hojas', 'atado', '', [['el atado', 1700]]], ['rucula', 'Rúcula', 'Hojas', 'atado', '#4f8a3a', [['el atado', 1300]]], ['verdeo', 'Cebolla de verdeo', 'Hojas', 'atado', '#4d9440', [['el atado', 1200]]],
+    ['huevos', 'Huevos color', 'Almacén fresco', 'huevos', '', [['la docena', 4200], ['maple de 30', 9600]]], ['ajo', 'Ajo', 'Almacén fresco', 'ajo', '', [['la cabeza', 700]]],
+  ],
+  clientes: [{ n: 'Marta G.', dir: 'Calle Ejemplo 1500, 2.º B' }, { n: 'Lucas P.', dir: 'Av. Muestra 410' }, { n: 'Familia Ríos', dir: 'Calle Prueba 5500', nota: 'Tocar timbre dos veces' }, { n: 'Norma', dir: 'Av. Ficticia 2700' }, { n: 'Sofía L.', dir: 'Calle Inventada 120' }, { n: 'Hugo', dir: 'Av. Imaginaria 7100' }, { n: 'Marta G.', dir: 'Calle Ejemplo 1500, 2.º B' }, { n: 'Carla', dir: 'Av. Muestra 80' }, { n: 'Jorge T.', dir: 'Calle Prueba 5321' }, { n: 'Lucas P.', dir: 'Av. Muestra 410' }],
+};

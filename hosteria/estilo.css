@@ -1,0 +1,3 @@
+:root { --fondo: #f4fafd; --papel: #fff; --tinta: #1d3b4a; --suave: #4f6b79; --linea: #c9dde6; --acento: #1d6f8f; --sobre: #fff; --tenue: #e1eff5; --r: 4px; --titulo: 'Newsreader'; --texto: 'Nunito'; --cielo: #bfe3f2; --sol: #ffcf5c; --mar: #3f9bbb; --arena: #ecd9ab; --techo: #b5483a; --frente: #fffdf6; --luz: #ffc94d; --apagada: #6b8794; --plano-manta: #8fc3d6; --plano-cama: #e8f1f5; }
+.portada { background: #bfe3f2; } .portada h1 { font-weight: 500; } .portada .nombre { font-size: 1.35rem; }
+.fichas h3, .mas h2, .mi h2, .lugares h2 { font-weight: 550; } .fichas h3 { font-size: 1.6rem; }

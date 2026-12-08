@@ -1,0 +1,3 @@
+:root { --fondo: #fff; --papel: #fff; --tinta: #1c2340; --suave: #555d7d; --linea: #d8dcea; --acento: #b4234f; --sobre: #fff; --tenue: #eef0f8; --r: 6px; --titulo: 'Instrument Sans'; --texto: 'Instrument Sans'; --frente: #3a4475; --frente-2: #232b52; --apagada: #2c3460; --luz: #ffd66e; --plano-manta: #c9cfe8; --plano-cama: #e9ecf7; }
+.portada { background: #1c2340; color: #fff; }
+.portada h1 { font-weight: 650; } .portada :focus-visible { outline-color: #ffd66e; }

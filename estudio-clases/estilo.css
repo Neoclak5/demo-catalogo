@@ -1,0 +1,2 @@
+:root { --fondo: #fff; --papel: #fff; --tinta: #4b1d3f; --suave: #83607a; --linea: #efd3da; --acento: #b02a55; --sobre: #fff; --tenue: #fdeaee; --r: 18px; --titulo: 'Fraunces'; --texto: 'Outfit'; }
+.portada { background: #fbd3db; } .portada h1 { font-weight: 450; } h2, h3 { font-weight: 500; } .clase { background: var(--tenue); } .boton { border-radius: 99px; } .hh b, .tira b, .gr, .cifras b { font-weight: 550; }

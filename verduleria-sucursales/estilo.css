@@ -1,0 +1,8 @@
+:root { --fondo: #fdeef4; --papel: #fff; --tinta: #3d0a24; --suave: #7a4a60; --linea: #efc9d8; --acento: #8e1550; --sobre: #fff; --tenue: #f9d7e4; --r: 14px; --titulo: 'Bricolage Grotesque'; --texto: 'Figtree'; }
+.portada { background: #8e1550; color: #fff; }
+.portada :focus-visible { outline-color: #fff; }
+.saludo h1 { font-weight: 800; }
+.portada .boton.claro { color: #fff; border-color: #fff; }
+.d-carteles li.oferta { background: #ffe25c; }
+.filtros nav button { border-radius: 99px; }
+.boton { border-radius: 99px; } .paso { border-radius: 99px; }

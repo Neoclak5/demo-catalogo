@@ -1,0 +1,8 @@
+:root { --fondo: #eef1f4; --papel: #fff; --tinta: #16222e; --suave: #52606e; --linea: #cfd6dd; --acento: #c2410c; --sobre: #fff; --tenue: #e2e8ee; --r: 3px; --titulo: 'Archivo'; --texto: 'Public Sans'; --ancho: 1240px; }
+.portada { background: #1d3a57; color: #fff; --linea: #47627d; }
+.portada :focus-visible { outline-color: #fff; }
+.saludo h1 { font-size: clamp(1.8rem, 1.2rem + 2.2vw, 2.9rem); font-weight: 750; max-width: 24ch; }
+.portada .boton.claro { color: #fff; border-color: #fff; }
+.portada select { color: #16222e; }
+.estrella { color: #1d3a57; }
+.d-tabla .sku { font-weight: 600; color: #1d3a57; }

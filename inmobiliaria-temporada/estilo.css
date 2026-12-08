@@ -1,0 +1,2 @@
+:root { --fondo: #fff; --papel: #fff; --tinta: #20261f; --suave: #596258; --linea: #d7ddd3; --acento: #d1440c; --sobre: #fff; --tenue: #eff5ec; --r: 7px; --titulo: 'Hanken Grotesk'; --texto: 'Hanken Grotesk'; --tierra: #e3ecd9; --calle: #fff; --arena: #f2dfa6; --mar: #7cc4d8; --plaza: #a9cf8b; --plano-manta: #f0a27c; --plano-cama: #f3ede8; }
+.portada { background: #eff5ec; } .portada h1 { font-weight: 750; font-size: clamp(2.1rem, 1.3rem + 2.6vw, 3.4rem); }

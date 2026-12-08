@@ -1,0 +1,2 @@
+:root { --fondo: #fff; --papel: #fff; --tinta: #1b3a30; --suave: #4e6b61; --linea: #cfe0d8; --acento: #1c6b54; --sobre: #fff; --tenue: #e5f3ec; --r: 12px; --titulo: 'Bricolage Grotesque'; --texto: 'Nunito'; }
+.portada { background: #d5ebe0; } .portada h1 { font-weight: 700; } .adorno svg { max-height: 340px; width: 100%; }

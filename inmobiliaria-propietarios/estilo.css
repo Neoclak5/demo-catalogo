@@ -1,0 +1,2 @@
+:root { --fondo: #fbfaff; --papel: #fff; --tinta: #231942; --suave: #5f5680; --linea: #dcd6ee; --acento: #5a2fc2; --sobre: #fff; --tenue: #eeeafa; --r: 12px; --titulo: 'Lexend'; --texto: 'Lexend'; --tierra: #e5dff6; --calle: #fbfaff; --arena: #f7e3b4; --mar: #8ccbe6; --plaza: #b7dcb0; --plano-manta: #c3b1f0; --plano-cama: #eeeafa; }
+.portada h1 { font-weight: 600; font-size: clamp(2rem, 1.3rem + 2.4vw, 3.2rem); } .mapa svg { border-radius: 24px; } .portada .boton, .busca .fechas, .busca .cuantos { border-radius: 14px; }

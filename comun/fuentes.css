@@ -1,0 +1,19 @@
+/* Tipografías con licencia abierta (SIL OFL). Solo se descargan las que usa cada demo. */
+@font-face{font-family:'Archivo';src:url(fuentes/archivo.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Big Shoulders Display';src:url(fuentes/big-shoulders-display.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Bricolage Grotesque';src:url(fuentes/bricolage-grotesque.woff2) format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:'Epilogue';src:url(fuentes/epilogue.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Familjen Grotesk';src:url(fuentes/familjen-grotesk.woff2) format('woff2');font-weight:400 700;font-display:swap}
+@font-face{font-family:'Figtree';src:url(fuentes/figtree.woff2) format('woff2');font-weight:300 900;font-display:swap}
+@font-face{font-family:'Fraunces';src:url(fuentes/fraunces.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Hanken Grotesk';src:url(fuentes/hanken-grotesk.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Instrument Sans';src:url(fuentes/instrument-sans.woff2) format('woff2');font-weight:400 700;font-display:swap}
+@font-face{font-family:'Lexend';src:url(fuentes/lexend.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Newsreader';src:url(fuentes/newsreader.woff2) format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:'Nunito';src:url(fuentes/nunito.woff2) format('woff2');font-weight:200 1000;font-display:swap}
+@font-face{font-family:'Oswald';src:url(fuentes/oswald.woff2) format('woff2');font-weight:200 700;font-display:swap}
+@font-face{font-family:'Outfit';src:url(fuentes/outfit.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Public Sans';src:url(fuentes/public-sans.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Rubik';src:url(fuentes/rubik.woff2) format('woff2');font-weight:300 900;font-display:swap}
+@font-face{font-family:'Sora';src:url(fuentes/sora.woff2) format('woff2');font-weight:100 800;font-display:swap}
+@font-face{font-family:'Unbounded';src:url(fuentes/unbounded.woff2) format('woff2');font-weight:200 900;font-display:swap}

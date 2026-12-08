@@ -1,0 +1,14 @@
+:root { --fondo: #20302a; --papel: #fff; --tinta: #f5f7f2; --suave: #bccabf; --linea: #476053; --acento: #ffe600; --sobre: #14201b; --tenue: #2b4037; --r: 2px; --titulo: 'Rubik'; --texto: 'Rubik'; --foco: #ffe600; }
+.saludo h1 { font-weight: 900; color: #ffe600; }
+/* Carteles flúo pinchados en el cajón, cada uno con su color */
+.d-carteles { gap: 1.4rem; }
+.d-carteles li { --tinta: #14201b; --suave: #33443b; --papel: #fff; --acento: #14201b; --sobre: #fff; --tenue: #0000001a; --linea: #00000033; color: #14201b; background: #ffe600; }
+.d-carteles li:nth-child(5n+2) { background: #ff8bc2; } .d-carteles li:nth-child(5n+3) { background: #8df06b; } .d-carteles li:nth-child(5n+5) { background: #ffab4a; }
+.d-carteles li:nth-child(odd) { rotate: -.9deg; } .d-carteles li:nth-child(3n) { rotate: 1deg; }
+.d-carteles .precio b { font-weight: 900; font-size: 2.1rem; }
+.d-carteles .agotado { background: #93a399 !important; }
+.filtros input, dialog, .panel .bloque, .panel .tabla-marco { --tinta: #14201b; --suave: #4b5c52; --linea: #cfd9d2; --tenue: #eef3ef; --papel: #fff; color: #14201b; }
+dialog, .panel .bloque { --acento: #1c5c39; --sobre: #fff; --foco: #1c5c39; }
+.panel .tabla-marco { --acento: #1c5c39; }
+.panel select { color: #14201b; }
+.carro { background: #ffe600; color: #14201b; } .carro .boton { background: #14201b; color: #fff; border-color: #14201b; }
